@@ -1,4 +1,3 @@
-# shiny-octo-engine
 Chat Interface Enhancement Proposal
 
 Overview
